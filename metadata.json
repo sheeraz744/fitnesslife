@@ -1,0 +1,6 @@
+{
+  "name": "Fitnesslife",
+  "description": "Premium athletic fitness center, strength conditioning, and personal training with structured results-focused coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
